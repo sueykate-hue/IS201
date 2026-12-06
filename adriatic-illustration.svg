@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">Illustration inspired by the Adriatic coast</title><desc id="desc">Terracotta-roofed buildings on a rocky coast overlooking blue-green water and mountains.</desc>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f7d6ab"/><stop offset="1" stop-color="#fef4de"/></linearGradient><linearGradient id="water" x2="0" y2="1"><stop stop-color="#7cb9b5"/><stop offset="1" stop-color="#23696f"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0h1200v630H0z"/><circle cx="916" cy="100" r="58" fill="#f7b77b"/>
+<path d="M0 322 130 189 215 264 339 121 452 275 578 188 760 321 866 182 1015 302 1120 185 1200 259V440H0Z" fill="#a7bab0"/>
+<path d="m0 361 160-62 131 38 187-52 125 41 168-39 152 39 166-55 111 59v300H0Z" fill="url(#water)"/>
+<g fill="none" stroke="#c5e3d6" stroke-width="3" opacity=".65"><path d="M580 427q100 12 192 0t220 0 M720 476q122-11 250 3t190-4 M630 545q150 16 293-4 M890 592q135 9 246-9 M410 595q90-15 160-7"/></g>
+<path d="M0 320 154 303 286 351 420 390 511 438 445 480 356 505 306 566 0 630Z" fill="#c0a88b"/>
+<path d="M0 379 152 354 270 390 410 430 450 467 321 491 279 547 0 590Z" fill="#e5d1ad"/>
+<g stroke="#917961" stroke-width="2">
+<path fill="#f7e5c5" d="M22 248h107v129H22z"/><path fill="#b9573b" d="m10 248 66-60 65 60z"/>
+<path fill="#efcda4" d="M133 292h105v112H133z"/><path fill="#c56d48" d="m121 292 65-50 63 50z"/>
+<path fill="#f5e3c5" d="M246 333h99v96h-99z"/><path fill="#a84a34" d="m236 333 58-50 62 50z"/>
+<path fill="#eed8b4" d="M357 374h74v75h-74z"/><path fill="#c56d48" d="m349 374 43-38 45 38z"/>
+<path fill="#f6e1bb" d="M77 180h43v132H77z"/><path fill="#ad593e" d="m69 180 29-46 30 46z"/>
+</g>
+<g fill="#567675"><path d="M45 269h16v28H45z M85 269h16v28H85z M153 316h15v26h-15z M199 316h15v26h-15z M266 353h15v24h-15z M307 353h15v24h-15z M377 392h12v21h-12z M405 392h12v21h-12z M88 199h19v28H88z"/></g>
+<g fill="#365b53"><path d="m10 360 17-77 17 77z M112 412l16-68 16 68z M210 459l19-77 19 77z M297 480l16-66 16 66z"/></g>
+<g transform="translate(900 380)"><path fill="#fff4da" d="M0 56h84l-14 11H12Z"/><path fill="#fdf5df" d="M39 52V-12L3 52Z"/><path fill="#d77951" d="M44 52V4l35 48Z"/></g>
+</svg>

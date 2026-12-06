@@ -1,0 +1,184 @@
+<!--
+Susie Wirthlin
+IS 201
+HTML Resume
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Susie Wirthlin | Resume</title>
+    <link rel="stylesheet" href="../styles/styles.css">
+    <link rel="stylesheet" href="../styles/layoutstyles.css">
+    <style>
+        /* Resume-specific formatting */
+        .mainbody { padding: clamp(18px, 3vw, 36px); }
+        .resume-intro { margin: 0 0 24px; color: #455452; line-height: 1.75; }
+        .resume-section { margin: 26px 0 32px; scroll-margin-top: 16px; }
+        .resume-section h2 { color: #24565c; font-family: Georgia, serif; font-size: 25px; border-bottom: 1px solid #cbd7cf; padding-bottom: 8px; margin: 0 0 18px; }
+        .resume-entry { padding: 0 0 18px; margin: 0 0 18px; border-bottom: 1px solid #e4e0d7; }
+        .resume-entry:last-child { border: 0; padding-bottom: 0; margin-bottom: 0; }
+        .resume-entry h3 { color: #253f41; font-size: 17px; line-height: 1.4; margin: 0 0 4px; }
+        .resume-organization { margin: 0; font-weight: bold; }
+        .resume-date { color: #526d65; font-size: 14px; margin: 4px 0 8px; }
+        .resume-entry p:last-child { margin-bottom: 0; }
+        .resume-section ul { padding-left: 21px; margin: 8px 0 0; }
+        .resume-section li { margin: 5px 0; font-size: 15px; font-style: normal; }
+        .skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+        .skills-grid h3 { font-size: 16px; color: #24565c; margin: 0; }
+        @media (max-width: 1050px) { .skills-grid { grid-template-columns: 1fr; } }
+        @media (max-width: 760px) {
+            .resume-section h2 { font-size: 23px; }
+            .mainbody { margin: 15px; }
+        }
+    </style>
+</head>
+<body class="resumebg" id="top">
+    <div class="common header">
+        <nav aria-label="Professional website">
+            <a href="../index.html">Home</a> |
+            <a href="#top" aria-current="page">Resume</a> |
+            <a href="aboutme.html">About Me</a>
+        </nav>
+        <h1>Susie Wirthlin | Resume</h1>
+    </div>
+
+    <div class="common leftmenu">
+        <img src="../Images/IMG_5050.JPG" alt="Susie Wirthlin">
+        <a href="#edu">Education</a><br>
+        <a href="#experience">Experience</a><br>
+        <a href="#skills">Skills</a>
+    </div>
+
+    <main class="common mainbody">
+        <p class="resume-intro">Brigham Young University business student with experience in customer service, leadership, and international service. Skilled in communication, teamwork, adaptability, and problem-solving through diverse experiences, including volunteering as an English teacher in Uganda and serving as a missionary in the Adriatic North Mission. Passionate about learning, growing professionally, and contributing positively to a team environment.</p>
+
+        <section class="resume-section" id="edu">
+            <h2>Education</h2>
+            <article class="resume-entry">
+                <h3>Brigham Young University</h3>
+                <p class="resume-organization">Bachelor of Business (in progress)</p>
+                <p class="resume-date">2026–2029 (expected)</p>
+                <p>Pre-Business Student &middot; Provo, Utah<br>GPA: 4.0 &middot; Expected graduation: May 2029</p>
+            </article>
+            <article class="resume-entry">
+                <h3>Northern Arizona University</h3>
+                <p class="resume-date">2023–2024</p>
+                <p>Nutrition coursework &amp; member of the NAU Dance Team</p>
+            </article>
+            <article class="resume-entry">
+                <h3>Queen Creek High School</h3>
+                <p class="resume-date">Arizona &middot; Graduated May 2023</p>
+                <p>GPA: 4.46</p>
+            </article>
+        </section>
+
+        <section class="resume-section" id="experience">
+            <h2>Work &amp; Volunteer Experience</h2>
+            <article class="resume-entry">
+                <h3>Office Secretary</h3>
+                <p class="resume-organization">Brigham Young University &middot; School of Family Life</p>
+                <p class="resume-date">August 2026–Present</p>
+                <ul>
+                    <li>Assist professors with a wide range of administrative and departmental tasks.</li>
+                    <li>Prepare and process departmental expense reports.</li>
+                    <li>Maintain accurate records and an organized, welcoming office environment.</li>
+                    <li>Support the coordination and execution of departmental events.</li>
+                </ul>
+            </article>
+            <article class="resume-entry">
+                <h3>Assistant to the Financial Director</h3>
+                <p class="resume-organization">Millennial Choirs &amp; Orchestras</p>
+                <p class="resume-date">May 2026–Present</p>
+                <ul>
+                    <li>Assist the Financial Director with administrative and financial tasks to support organizational operations.</li>
+                    <li>Help maintain accurate records, organize financial information, track transactions, and assist with reconciliation.</li>
+                    <li>Support budgeting, reporting, and coordination of financial processes.</li>
+                </ul>
+            </article>
+            <article class="resume-entry">
+                <h3>Full-Time Missionary</h3>
+                <p class="resume-organization">The Church of Jesus Christ of Latter-day Saints &middot; Adriatic North Mission</p>
+                <p class="resume-date">October 2024–May 2026</p>
+                <ul>
+                    <li>Served a full-time mission in a multicultural environment, developing strong communication, goal-setting, leadership, and interpersonal skills.</li>
+                    <li>Built relationships with individuals from diverse backgrounds through service, teaching, and community outreach.</li>
+                    <li>Learned and used foreign languages while adapting to new cultures and environments.</li>
+                </ul>
+            </article>
+            <article class="resume-entry">
+                <h3>Volunteer English Teacher</h3>
+                <p class="resume-organization">International Language Program &middot; Uganda, Africa</p>
+                <p class="resume-date">Summer 2024</p>
+                <ul>
+                    <li>Taught English lessons to students in a diverse, cross-cultural classroom environment.</li>
+                    <li>Created engaging activities and adapted lessons to meet students' learning needs.</li>
+                    <li>Built positive relationships with students and teachers while encouraging confidence and communication skills.</li>
+                </ul>
+            </article>
+            <article class="resume-entry">
+                <h3>Team Member</h3>
+                <p class="resume-organization">Levitate Trampoline Park</p>
+                <p class="resume-date">March–May 2024</p>
+                <ul>
+                    <li>Provided excellent customer service by assisting guests and ensuring a safe, fun experience.</li>
+                    <li>Monitored trampoline areas and followed safety procedures to maintain a secure environment.</li>
+                    <li>Assisted with check-ins, party events, and daily park operations.</li>
+                </ul>
+            </article>
+            <article class="resume-entry">
+                <h3>Server</h3>
+                <p class="resume-organization">Jeremiah's Italian Ice</p>
+                <p class="resume-date">May 2021–February 2022</p>
+                <ul>
+                    <li>Provided friendly and efficient customer service in a fast-paced environment.</li>
+                    <li>Assisted customers with menu selections, orders, and payments while ensuring a positive experience.</li>
+                    <li>Maintained a clean, organized, and welcoming service area.</li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="resume-section" id="skills">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div>
+                    <h3>Professional &amp; Interpersonal</h3>
+                    <ul>
+                        <li>Communication &amp; interpersonal skills</li>
+                        <li>Leadership &amp; team collaboration</li>
+                        <li>Customer service</li>
+                        <li>Organization &amp; time management</li>
+                        <li>Problem-solving</li>
+                        <li>Adaptability &amp; cross-cultural communication</li>
+                        <li>Multilingual communication (Croatian, Serbian, and Slovene)</li>
+                        <li>Financial record keeping</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Technical &amp; Business</h3>
+                    <ul>
+                        <li>Database design &amp; development</li>
+                        <li>Entity-relationship diagramming</li>
+                        <li>Structured Query Language (SQL)</li>
+                        <li>Tableau</li>
+                        <li>Excel Solver, pivot tables, and charts</li>
+                        <li>HTML, CSS, and Bootstrap</li>
+                        <li>Flowchart diagramming</li>
+                        <li>Visual Basic for Applications (VBA) programming in Excel</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <aside class="common rightmenu">
+        <h2>Susie Wirthlin</h2>
+        <p>Business Student<br>Brigham Young University</p>
+    </aside>
+
+    <div class="common footer">
+        &copy; 2026 | Susie Wirthlin | <a href="#top">Back to Top ↑</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,72 @@
+/* Resume positioning: five sections */
+.resumebg { margin: 0; }
+.common { box-sizing: border-box; }
+.header {
+    position: relative;
+    z-index: 2;
+    min-height: 110px;
+    padding: 16px 24px;
+    background: #24565c;
+    color: white;
+}
+.header nav { text-align: right; }
+.resumebg .header a, .resumebg .footer a { color: white; }
+.header h1 { color: white; margin: 8px 0 0; font-family: Georgia, serif; }
+.leftmenu {
+    position: absolute;
+    top: 130px;
+    left: 20px;
+    width: 160px;
+    padding: 12px;
+    border-right: 1px solid #b7c5bd;
+    z-index: 1;
+}
+.resumebg .leftmenu img {
+    display: block;
+    width: 100%;
+    height: auto;
+    box-sizing: border-box;
+    margin: 0 0 15px;
+}
+.mainbody {
+    position: relative;
+    margin: 20px 230px 80px 200px;
+    padding: 20px;
+    min-height: 60vh;
+    background: #fffdf9;
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+}
+.mainbody ul { margin-bottom: 18px; }
+.rightmenu {
+    position: absolute;
+    top: 130px;
+    right: 20px;
+    width: 190px;
+    padding: 12px;
+    border-left: 1px solid #b7c5bd;
+    overflow-wrap: anywhere;
+}
+.rightmenu h2 { font-size: 19px; color: #24565c; }
+.footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 12px;
+    background: #24565c;
+    color: white;
+    text-align: center;
+    z-index: 100;
+}
+/* Keep content readable on smaller screens */
+@media (max-width: 760px) {
+    .leftmenu, .rightmenu { position: static; width: auto; margin: 15px; border: 0; }
+    .resumebg .leftmenu img { float: left; width: 100px; margin: 0 18px 10px 0; }
+    .leftmenu { display: flow-root; }
+    .mainbody { margin: 15px; min-height: 0; }
+    .footer { position: static; }
+}
+
+.resumebg .header a:visited, .resumebg .header a:hover,
+.resumebg .footer a:visited, .resumebg .footer a:hover { color: white; }
